@@ -1,0 +1,20 @@
+# Virtual environment
+3lc-env/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local data and artifacts
+data/
+*.pth
+submission.csv
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
